@@ -7,3 +7,5 @@
 
 [Aerospike development docs](https://www.aerospike.com/docs/client/index.html)
 this makes it really easy to see how kvs is used
+
+[Amazon's Dynamo Distributed Key-Value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
